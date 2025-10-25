@@ -1,0 +1,6 @@
+2025-10-23 20:43:36,005 - __main__ - INFO - 🚀 Starting WEXLEY...
+2025-10-23 20:43:36,005 - wexley.core.agent - INFO - WEXLEY agent initialized
+2025-10-23 20:43:36,006 - wexley.core.voice_in - INFO - Voice input initialized
+2025-10-23 20:43:36,006 - wexley.core.voice_out - INFO - Voice output initialized with voice: Wq15xSaY3gWvazBRaGEU
+2025-10-23 20:43:36,006 - wexley.core.voice_out - INFO - Speaking: WEXLEY online. Ready when you are, Rishi....
+2025-10-23 20:43:36,110 - wexley.core.voice_in - INFO - Started listening for wake word

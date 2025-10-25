@@ -1,0 +1,32 @@
+# === Core LLM / Google Gemini ===
+google-generativeai==0.7.2
+httpx==0.27.2
+pydantic>=2.7,<3
+aiohttp==3.10.10
+
+# === Audio I/O & Playback ===
+pydub==0.25.1
+pyaudio==0.2.14
+sounddevice==0.4.7
+soundfile==0.12.1
+webrtcvad==2.0.10
+pynput==1.7.7
+
+# === Speech APIs (Whisper + optional TTS fallback) ===
+openai==1.43.0
+
+# === Tools (Search, Spotify, Weather helper deps) ===
+tavily-python==0.5.0
+spotipy==2.23.0
+
+# === Memory (Chroma + compatibility pins) ===
+chromadb==0.5.11
+posthog==2.4.2
+numpy<2.0
+
+# === Utilities ===
+python-dotenv==1.0.1
+pytz==2024.1
+requests==2.32.3
+# Pin urllib3<2 to avoid LibreSSL/OpenSSL warnings on macOS system Python
+urllib3==1.26.20
